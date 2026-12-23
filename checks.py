@@ -56,7 +56,7 @@ check("urllib" not in code and "requests" not in code, "no outbound HTTP in agen
 check("eval(" not in code and "exec(" not in code and "pickle" not in code, "no dynamic execution")
 
 # 5. Demo HTML escapes embedded JSON
-demo = (ROOT / "demo" / "index.html").read_text(encoding="utf-8")
+demo = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
 check("<script>" in demo and "</script>" in demo and "\\u003c" in (ROOT / "make_demo.py").read_text(),
       "demo escapes < in embedded JSON")
 check("I Forced My Agent to Return JSON" in demo, "demo title present")
