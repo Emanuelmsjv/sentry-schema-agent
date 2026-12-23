@@ -106,7 +106,7 @@ safe_json = lambda obj: json.dumps(obj).replace("<", "\\u003c").replace(">", "\\
 html = (HTML.replace("__ROWS__", rows)
             .replace("__DATA__", safe_json(by_q))
             .replace("__VERSIONS__", safe_json(versions)))
-out = ROOT / "demo"
+out = ROOT / "docs"
 out.mkdir(exist_ok=True)
 (out / "index.html").write_text(html, encoding="utf-8")
 print(f"wrote {out / 'index.html'} ({len(runs)} runs)")

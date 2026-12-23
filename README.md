@@ -14,11 +14,11 @@ Three releases of the same agent harness, all traced to Sentry:
 python -m pip install -r requirements.txt
 # SENTRY_DSN is read from .env (gitignored), or pass --dsn / set $env:SENTRY_DSN
 python schema_agent.py          # 120 runs: 40 questions x 3 releases
-python make_demo.py             # static judge demo -> demo/index.html
+python make_demo.py             # static judge demo -> docs/index.html
 python selfcheck.py             # offline assertions on all 3 releases
 ```
 
-Publish `demo/` to GitHub Pages for the challenge's *working link* demo (no video needed).
+`docs/index.html` is served by GitHub Pages at https://emanuelmsjv.github.io/sentry-schema-agent/ — the challenge's *working link* demo (no video needed).
 
 ## Results (40 fixed questions: 24 dev / 16 frozen holdout)
 
